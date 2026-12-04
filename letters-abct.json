@@ -1,0 +1,1297 @@
+{
+  "format": 1,
+  "id": "letters-abct",
+  "contentVersion": "2026.12.04-1",
+  "title": "ארץ האותיות",
+  "subtitle": "A · B · C · T",
+  "subject": "אנגלית",
+  "source": "דף חזרה: מבחן באנגלית – האותיות A B C T והמילים המתחילות בהן",
+  "theme": "meadow",
+  "_needsEngine": "סוגים חדשים: lines (מיקום אות על השורות), trace (כתיבה באצבע); שדות חדשים: say (הקראה), word (מילה לקריאה), kind",
+  "stations": [
+    {
+      "id": "a",
+      "title": "בית A",
+      "emoji": "",
+      "letter": {
+        "big": "A",
+        "small": "a",
+        "name": "ay",
+        "tip": "**A** גדולה נראית כמו גג עם קו באמצע. **a** קטנה היא עיגול קטן עם קו מימין."
+      },
+      "words": [
+        {
+          "text": "alligator",
+          "emoji": "🐊",
+          "he": "תנין"
+        },
+        {
+          "text": "ant",
+          "emoji": "🐜",
+          "he": "נמלה"
+        },
+        {
+          "text": "apple",
+          "emoji": "🍎",
+          "he": "תפוח"
+        },
+        {
+          "text": "ask",
+          "emoji": "🙋",
+          "he": "לשאול"
+        }
+      ],
+      "items": [
+        {
+          "id": "pair-small",
+          "type": "mc",
+          "source": "worksheet",
+          "kind": "letters",
+          "prompt": "איזו היא האות הקטנה של [[A]]?",
+          "options": [
+            {
+              "text": "a"
+            },
+            {
+              "text": "b"
+            },
+            {
+              "text": "c"
+            },
+            {
+              "text": "t"
+            }
+          ],
+          "answer": "a",
+          "say": "ay",
+          "hints": [
+            "**A** גדולה נראית כמו גג עם קו באמצע. **a** קטנה היא עיגול קטן עם קו מימין."
+          ]
+        },
+        {
+          "id": "pair-big",
+          "type": "mc",
+          "source": "worksheet",
+          "kind": "letters",
+          "prompt": "איזו היא האות הגדולה של [[a]]?",
+          "options": [
+            {
+              "text": "A"
+            },
+            {
+              "text": "B"
+            },
+            {
+              "text": "C"
+            },
+            {
+              "text": "T"
+            }
+          ],
+          "answer": "A",
+          "say": "ay",
+          "hints": [
+            "**A** גדולה נראית כמו גג עם קו באמצע. **a** קטנה היא עיגול קטן עם קו מימין."
+          ]
+        },
+        {
+          "id": "lines-small",
+          "type": "lines",
+          "source": "worksheet",
+          "char": "a",
+          "prompt": "איזו [[a]] כתובה נכון על השורות?",
+          "variants": [
+            "ok",
+            "float",
+            "grow"
+          ],
+          "answer": "ok",
+          "hints": [
+            "**a** קטנה יושבת רק ברווח האמצעי – בין השורה השנייה לשורה השלישית."
+          ]
+        },
+        {
+          "id": "lines-big",
+          "type": "lines",
+          "source": "worksheet",
+          "char": "A",
+          "prompt": "איזו [[A]] כתובה נכון על השורות?",
+          "variants": [
+            "ok",
+            "shrink",
+            "low"
+          ],
+          "answer": "ok",
+          "hints": [
+            "אות גדולה מתחילה בשורה העליונה ונגמרת בשורה השלישית – תופסת שני רווחים."
+          ]
+        },
+        {
+          "id": "trace",
+          "type": "trace",
+          "source": "worksheet",
+          "chars": [
+            "A",
+            "a"
+          ],
+          "prompt": "כתבי [[A]] ו-[[a]] על השורות. עברי עם האצבע על הקו המקווקו.",
+          "hints": [
+            "התחילי מהנקודה הירוקה ועברי לאט על כל הקו המקווקו."
+          ]
+        },
+        {
+          "id": "listen-alligator",
+          "type": "mc",
+          "source": "worksheet",
+          "kind": "pictures",
+          "prompt": "הקשיבי למילה ובחרי את התמונה המתאימה",
+          "say": "alligator",
+          "options": [
+            {
+              "text": "alligator",
+              "emoji": "🐊",
+              "he": "תנין"
+            },
+            {
+              "text": "bag",
+              "emoji": "🎒",
+              "he": "תיק"
+            },
+            {
+              "text": "camp",
+              "emoji": "⛺",
+              "he": "מחנה"
+            }
+          ],
+          "answer": "alligator",
+          "hints": [
+            "המילה מתחילה באות [[A]]. חפשי משהו שמתחיל ב-[[A]]. אפשר ללחוץ 🔊 שוב."
+          ]
+        },
+        {
+          "id": "listen-ant",
+          "type": "mc",
+          "source": "worksheet",
+          "kind": "pictures",
+          "prompt": "הקשיבי למילה ובחרי את התמונה המתאימה",
+          "say": "ant",
+          "options": [
+            {
+              "text": "ant",
+              "emoji": "🐜",
+              "he": "נמלה"
+            },
+            {
+              "text": "banana",
+              "emoji": "🍌",
+              "he": "בננה"
+            },
+            {
+              "text": "cat",
+              "emoji": "🐱",
+              "he": "חתול"
+            }
+          ],
+          "answer": "ant",
+          "hints": [
+            "המילה מתחילה באות [[A]]. חפשי משהו שמתחיל ב-[[A]]. אפשר ללחוץ 🔊 שוב."
+          ]
+        },
+        {
+          "id": "read-apple",
+          "type": "mc",
+          "source": "worksheet",
+          "kind": "pictures",
+          "prompt": "קראי את המילה ובחרי את התמונה המתאימה",
+          "word": "apple",
+          "options": [
+            {
+              "text": "apple",
+              "emoji": "🍎",
+              "he": "תפוח"
+            },
+            {
+              "text": "book",
+              "emoji": "📖",
+              "he": "ספר"
+            },
+            {
+              "text": "clown",
+              "emoji": "🤡",
+              "he": "ליצן"
+            }
+          ],
+          "answer": "apple",
+          "hints": [
+            "המילה מתחילה באות [[a]]. איזו תמונה מתחילה ב-[[A]]?"
+          ]
+        },
+        {
+          "id": "read-ask",
+          "type": "mc",
+          "source": "worksheet",
+          "kind": "pictures",
+          "prompt": "קראי את המילה ובחרי את התמונה המתאימה",
+          "word": "ask",
+          "options": [
+            {
+              "text": "ask",
+              "emoji": "🙋",
+              "he": "לשאול"
+            },
+            {
+              "text": "baby",
+              "emoji": "👶",
+              "he": "תינוק"
+            },
+            {
+              "text": "crayons",
+              "emoji": "🖍️",
+              "he": "צבעים"
+            }
+          ],
+          "answer": "ask",
+          "hints": [
+            "המילה מתחילה באות [[a]]. איזו תמונה מתחילה ב-[[A]]?"
+          ]
+        },
+        {
+          "id": "starts-alligator",
+          "type": "mc",
+          "source": "worksheet",
+          "kind": "words",
+          "prompt": "איזו מילה מתחילה באות [[A]]?",
+          "options": [
+            {
+              "text": "alligator",
+              "emoji": "🐊",
+              "he": "תנין"
+            },
+            {
+              "text": "ball",
+              "emoji": "⚽",
+              "he": "כדור"
+            },
+            {
+              "text": "teacher",
+              "emoji": "👩‍🏫",
+              "he": "מורה"
+            }
+          ],
+          "answer": "alligator",
+          "hints": [
+            "הסתכלי על האות הראשונה בכל מילה. אנחנו מחפשות [[a]]."
+          ]
+        },
+        {
+          "id": "fill-ant",
+          "type": "fill",
+          "source": "worksheet",
+          "emoji": "🐜",
+          "say": "ant",
+          "sentence": "___nt",
+          "words": [
+            "a",
+            "b",
+            "c",
+            "t"
+          ],
+          "answer": "a",
+          "hints": [
+            "אמרי את המילה בקול: נמלה 🐜. איזה צליל שומעים בהתחלה?"
+          ]
+        },
+        {
+          "id": "fill-apple",
+          "type": "fill",
+          "source": "worksheet",
+          "emoji": "🍎",
+          "say": "apple",
+          "sentence": "___pple",
+          "words": [
+            "a",
+            "b",
+            "c",
+            "t"
+          ],
+          "answer": "a",
+          "hints": [
+            "אמרי את המילה בקול: תפוח 🍎. איזה צליל שומעים בהתחלה?"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b",
+      "title": "בית B",
+      "emoji": "",
+      "letter": {
+        "big": "B",
+        "small": "b",
+        "name": "bee",
+        "tip": "**b** קטנה: קו ארוך מלמעלה, ובטן אחת למטה בצד ימין. (אצל **d** הבטן בצד שמאל!)"
+      },
+      "words": [
+        {
+          "text": "bag",
+          "emoji": "🎒",
+          "he": "תיק"
+        },
+        {
+          "text": "banana",
+          "emoji": "🍌",
+          "he": "בננה"
+        },
+        {
+          "text": "ball",
+          "emoji": "⚽",
+          "he": "כדור"
+        },
+        {
+          "text": "book",
+          "emoji": "📖",
+          "he": "ספר"
+        },
+        {
+          "text": "baby",
+          "emoji": "👶",
+          "he": "תינוק"
+        },
+        {
+          "text": "bus",
+          "emoji": "🚌",
+          "he": "אוטובוס"
+        },
+        {
+          "text": "bat",
+          "emoji": "🦇",
+          "he": "עטלף"
+        }
+      ],
+      "items": [
+        {
+          "id": "pair-small",
+          "type": "mc",
+          "source": "worksheet",
+          "kind": "letters",
+          "prompt": "איזו היא האות הקטנה של [[B]]?",
+          "options": [
+            {
+              "text": "a"
+            },
+            {
+              "text": "b"
+            },
+            {
+              "text": "c"
+            },
+            {
+              "text": "t"
+            }
+          ],
+          "answer": "b",
+          "say": "bee",
+          "hints": [
+            "**b** קטנה: קו ארוך מלמעלה, ובטן אחת למטה בצד ימין. (אצל **d** הבטן בצד שמאל!)"
+          ]
+        },
+        {
+          "id": "pair-big",
+          "type": "mc",
+          "source": "worksheet",
+          "kind": "letters",
+          "prompt": "איזו היא האות הגדולה של [[b]]?",
+          "options": [
+            {
+              "text": "A"
+            },
+            {
+              "text": "B"
+            },
+            {
+              "text": "C"
+            },
+            {
+              "text": "T"
+            }
+          ],
+          "answer": "B",
+          "say": "bee",
+          "hints": [
+            "**b** קטנה: קו ארוך מלמעלה, ובטן אחת למטה בצד ימין. (אצל **d** הבטן בצד שמאל!)"
+          ]
+        },
+        {
+          "id": "lines-small",
+          "type": "lines",
+          "source": "worksheet",
+          "char": "b",
+          "prompt": "איזו [[b]] כתובה נכון על השורות?",
+          "variants": [
+            "ok",
+            "low",
+            "shrink"
+          ],
+          "answer": "ok",
+          "hints": [
+            "**b** היא אות גבוהה: הקו מתחיל בשורה העליונה, והבטן ברווח האמצעי."
+          ]
+        },
+        {
+          "id": "lines-big",
+          "type": "lines",
+          "source": "worksheet",
+          "char": "B",
+          "prompt": "איזו [[B]] כתובה נכון על השורות?",
+          "variants": [
+            "ok",
+            "shrink",
+            "low"
+          ],
+          "answer": "ok",
+          "hints": [
+            "אות גדולה מתחילה בשורה העליונה ונגמרת בשורה השלישית – תופסת שני רווחים."
+          ]
+        },
+        {
+          "id": "trace",
+          "type": "trace",
+          "source": "worksheet",
+          "chars": [
+            "B",
+            "b"
+          ],
+          "prompt": "כתבי [[B]] ו-[[b]] על השורות. עברי עם האצבע על הקו המקווקו.",
+          "hints": [
+            "התחילי מהנקודה הירוקה ועברי לאט על כל הקו המקווקו."
+          ]
+        },
+        {
+          "id": "listen-bag",
+          "type": "mc",
+          "source": "worksheet",
+          "kind": "pictures",
+          "prompt": "הקשיבי למילה ובחרי את התמונה המתאימה",
+          "say": "bag",
+          "options": [
+            {
+              "text": "bag",
+              "emoji": "🎒",
+              "he": "תיק"
+            },
+            {
+              "text": "ant",
+              "emoji": "🐜",
+              "he": "נמלה"
+            },
+            {
+              "text": "cat",
+              "emoji": "🐱",
+              "he": "חתול"
+            }
+          ],
+          "answer": "bag",
+          "hints": [
+            "המילה מתחילה באות [[B]]. חפשי משהו שמתחיל ב-[[B]]. אפשר ללחוץ 🔊 שוב."
+          ]
+        },
+        {
+          "id": "listen-banana",
+          "type": "mc",
+          "source": "worksheet",
+          "kind": "pictures",
+          "prompt": "הקשיבי למילה ובחרי את התמונה המתאימה",
+          "say": "banana",
+          "options": [
+            {
+              "text": "banana",
+              "emoji": "🍌",
+              "he": "בננה"
+            },
+            {
+              "text": "apple",
+              "emoji": "🍎",
+              "he": "תפוח"
+            },
+            {
+              "text": "classroom",
+              "emoji": "🏫",
+              "he": "כיתה"
+            }
+          ],
+          "answer": "banana",
+          "hints": [
+            "המילה מתחילה באות [[B]]. חפשי משהו שמתחיל ב-[[B]]. אפשר ללחוץ 🔊 שוב."
+          ]
+        },
+        {
+          "id": "read-ball",
+          "type": "mc",
+          "source": "worksheet",
+          "kind": "pictures",
+          "prompt": "קראי את המילה ובחרי את התמונה המתאימה",
+          "word": "ball",
+          "options": [
+            {
+              "text": "ball",
+              "emoji": "⚽",
+              "he": "כדור"
+            },
+            {
+              "text": "alligator",
+              "emoji": "🐊",
+              "he": "תנין"
+            },
+            {
+              "text": "crayons",
+              "emoji": "🖍️",
+              "he": "צבעים"
+            }
+          ],
+          "answer": "ball",
+          "hints": [
+            "המילה מתחילה באות [[b]]. איזו תמונה מתחילה ב-[[B]]?"
+          ]
+        },
+        {
+          "id": "read-book",
+          "type": "mc",
+          "source": "worksheet",
+          "kind": "pictures",
+          "prompt": "קראי את המילה ובחרי את התמונה המתאימה",
+          "word": "book",
+          "options": [
+            {
+              "text": "book",
+              "emoji": "📖",
+              "he": "ספר"
+            },
+            {
+              "text": "ant",
+              "emoji": "🐜",
+              "he": "נמלה"
+            },
+            {
+              "text": "cake",
+              "emoji": "🎂",
+              "he": "עוגה"
+            }
+          ],
+          "answer": "book",
+          "hints": [
+            "המילה מתחילה באות [[b]]. איזו תמונה מתחילה ב-[[B]]?"
+          ]
+        },
+        {
+          "id": "starts-baby",
+          "type": "mc",
+          "source": "worksheet",
+          "kind": "words",
+          "prompt": "איזו מילה מתחילה באות [[B]]?",
+          "options": [
+            {
+              "text": "baby",
+              "emoji": "👶",
+              "he": "תינוק"
+            },
+            {
+              "text": "ask",
+              "emoji": "🙋",
+              "he": "לשאול"
+            },
+            {
+              "text": "talk",
+              "emoji": "🗣️",
+              "he": "לדבר"
+            }
+          ],
+          "answer": "baby",
+          "hints": [
+            "הסתכלי על האות הראשונה בכל מילה. אנחנו מחפשות [[b]]."
+          ]
+        },
+        {
+          "id": "fill-bus",
+          "type": "fill",
+          "source": "worksheet",
+          "emoji": "🚌",
+          "say": "bus",
+          "sentence": "___us",
+          "words": [
+            "a",
+            "b",
+            "c",
+            "t"
+          ],
+          "answer": "b",
+          "hints": [
+            "אמרי את המילה בקול: אוטובוס 🚌. איזה צליל שומעים בהתחלה?"
+          ]
+        },
+        {
+          "id": "fill-bat",
+          "type": "fill",
+          "source": "worksheet",
+          "emoji": "🦇",
+          "say": "bat",
+          "sentence": "___at",
+          "words": [
+            "a",
+            "b",
+            "c",
+            "t"
+          ],
+          "answer": "b",
+          "hints": [
+            "אמרי את המילה בקול: עטלף 🦇. איזה צליל שומעים בהתחלה?"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c",
+      "title": "בית C",
+      "emoji": "",
+      "letter": {
+        "big": "C",
+        "small": "c",
+        "name": "see",
+        "tip": "**C** ו-**c** הן אותה צורה – חצי עיגול פתוח. רק הגודל שונה."
+      },
+      "words": [
+        {
+          "text": "cake",
+          "emoji": "🎂",
+          "he": "עוגה"
+        },
+        {
+          "text": "camp",
+          "emoji": "⛺",
+          "he": "מחנה"
+        },
+        {
+          "text": "cat",
+          "emoji": "🐱",
+          "he": "חתול"
+        },
+        {
+          "text": "classroom",
+          "emoji": "🏫",
+          "he": "כיתה"
+        },
+        {
+          "text": "clown",
+          "emoji": "🤡",
+          "he": "ליצן"
+        },
+        {
+          "text": "crayons",
+          "emoji": "🖍️",
+          "he": "צבעים"
+        }
+      ],
+      "items": [
+        {
+          "id": "pair-small",
+          "type": "mc",
+          "source": "worksheet",
+          "kind": "letters",
+          "prompt": "איזו היא האות הקטנה של [[C]]?",
+          "options": [
+            {
+              "text": "a"
+            },
+            {
+              "text": "b"
+            },
+            {
+              "text": "c"
+            },
+            {
+              "text": "t"
+            }
+          ],
+          "answer": "c",
+          "say": "see",
+          "hints": [
+            "**C** ו-**c** הן אותה צורה – חצי עיגול פתוח. רק הגודל שונה."
+          ]
+        },
+        {
+          "id": "pair-big",
+          "type": "mc",
+          "source": "worksheet",
+          "kind": "letters",
+          "prompt": "איזו היא האות הגדולה של [[c]]?",
+          "options": [
+            {
+              "text": "A"
+            },
+            {
+              "text": "B"
+            },
+            {
+              "text": "C"
+            },
+            {
+              "text": "T"
+            }
+          ],
+          "answer": "C",
+          "say": "see",
+          "hints": [
+            "**C** ו-**c** הן אותה צורה – חצי עיגול פתוח. רק הגודל שונה."
+          ]
+        },
+        {
+          "id": "lines-small",
+          "type": "lines",
+          "source": "worksheet",
+          "char": "c",
+          "prompt": "איזו [[c]] כתובה נכון על השורות?",
+          "variants": [
+            "ok",
+            "float",
+            "grow"
+          ],
+          "answer": "ok",
+          "hints": [
+            "**c** קטנה יושבת רק ברווח האמצעי – בין השורה השנייה לשורה השלישית."
+          ]
+        },
+        {
+          "id": "lines-big",
+          "type": "lines",
+          "source": "worksheet",
+          "char": "C",
+          "prompt": "איזו [[C]] כתובה נכון על השורות?",
+          "variants": [
+            "ok",
+            "shrink",
+            "low"
+          ],
+          "answer": "ok",
+          "hints": [
+            "אות גדולה מתחילה בשורה העליונה ונגמרת בשורה השלישית – תופסת שני רווחים."
+          ]
+        },
+        {
+          "id": "trace",
+          "type": "trace",
+          "source": "worksheet",
+          "chars": [
+            "C",
+            "c"
+          ],
+          "prompt": "כתבי [[C]] ו-[[c]] על השורות. עברי עם האצבע על הקו המקווקו.",
+          "hints": [
+            "התחילי מהנקודה הירוקה ועברי לאט על כל הקו המקווקו."
+          ]
+        },
+        {
+          "id": "listen-cake",
+          "type": "mc",
+          "source": "worksheet",
+          "kind": "pictures",
+          "prompt": "הקשיבי למילה ובחרי את התמונה המתאימה",
+          "say": "cake",
+          "options": [
+            {
+              "text": "cake",
+              "emoji": "🎂",
+              "he": "עוגה"
+            },
+            {
+              "text": "apple",
+              "emoji": "🍎",
+              "he": "תפוח"
+            },
+            {
+              "text": "book",
+              "emoji": "📖",
+              "he": "ספר"
+            }
+          ],
+          "answer": "cake",
+          "hints": [
+            "המילה מתחילה באות [[C]]. חפשי משהו שמתחיל ב-[[C]]. אפשר ללחוץ 🔊 שוב."
+          ]
+        },
+        {
+          "id": "listen-camp",
+          "type": "mc",
+          "source": "worksheet",
+          "kind": "pictures",
+          "prompt": "הקשיבי למילה ובחרי את התמונה המתאימה",
+          "say": "camp",
+          "options": [
+            {
+              "text": "camp",
+              "emoji": "⛺",
+              "he": "מחנה"
+            },
+            {
+              "text": "ask",
+              "emoji": "🙋",
+              "he": "לשאול"
+            },
+            {
+              "text": "baby",
+              "emoji": "👶",
+              "he": "תינוק"
+            }
+          ],
+          "answer": "camp",
+          "hints": [
+            "המילה מתחילה באות [[C]]. חפשי משהו שמתחיל ב-[[C]]. אפשר ללחוץ 🔊 שוב."
+          ]
+        },
+        {
+          "id": "read-cat",
+          "type": "mc",
+          "source": "worksheet",
+          "kind": "pictures",
+          "prompt": "קראי את המילה ובחרי את התמונה המתאימה",
+          "word": "cat",
+          "options": [
+            {
+              "text": "cat",
+              "emoji": "🐱",
+              "he": "חתול"
+            },
+            {
+              "text": "ant",
+              "emoji": "🐜",
+              "he": "נמלה"
+            },
+            {
+              "text": "bat",
+              "emoji": "🦇",
+              "he": "עטלף"
+            }
+          ],
+          "answer": "cat",
+          "hints": [
+            "המילה מתחילה באות [[c]]. איזו תמונה מתחילה ב-[[C]]?"
+          ]
+        },
+        {
+          "id": "read-classroom",
+          "type": "mc",
+          "source": "worksheet",
+          "kind": "pictures",
+          "prompt": "קראי את המילה ובחרי את התמונה המתאימה",
+          "word": "classroom",
+          "options": [
+            {
+              "text": "classroom",
+              "emoji": "🏫",
+              "he": "כיתה"
+            },
+            {
+              "text": "apple",
+              "emoji": "🍎",
+              "he": "תפוח"
+            },
+            {
+              "text": "bag",
+              "emoji": "🎒",
+              "he": "תיק"
+            }
+          ],
+          "answer": "classroom",
+          "hints": [
+            "המילה מתחילה באות [[c]]. איזו תמונה מתחילה ב-[[C]]?"
+          ]
+        },
+        {
+          "id": "starts-clown",
+          "type": "mc",
+          "source": "worksheet",
+          "kind": "words",
+          "prompt": "איזו מילה מתחילה באות [[C]]?",
+          "options": [
+            {
+              "text": "clown",
+              "emoji": "🤡",
+              "he": "ליצן"
+            },
+            {
+              "text": "alligator",
+              "emoji": "🐊",
+              "he": "תנין"
+            },
+            {
+              "text": "test",
+              "emoji": "📝",
+              "he": "מבחן"
+            }
+          ],
+          "answer": "clown",
+          "hints": [
+            "הסתכלי על האות הראשונה בכל מילה. אנחנו מחפשות [[c]]."
+          ]
+        },
+        {
+          "id": "fill-crayons",
+          "type": "fill",
+          "source": "worksheet",
+          "emoji": "🖍️",
+          "say": "crayons",
+          "sentence": "___rayons",
+          "words": [
+            "a",
+            "b",
+            "c",
+            "t"
+          ],
+          "answer": "c",
+          "hints": [
+            "אמרי את המילה בקול: צבעים 🖍️. איזה צליל שומעים בהתחלה?"
+          ]
+        },
+        {
+          "id": "fill-cake",
+          "type": "fill",
+          "source": "worksheet",
+          "emoji": "🎂",
+          "say": "cake",
+          "sentence": "___ake",
+          "words": [
+            "a",
+            "b",
+            "c",
+            "t"
+          ],
+          "answer": "c",
+          "hints": [
+            "אמרי את המילה בקול: עוגה 🎂. איזה צליל שומעים בהתחלה?"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "t",
+      "title": "בית T",
+      "emoji": "",
+      "letter": {
+        "big": "T",
+        "small": "t",
+        "name": "tee",
+        "tip": "**T** גדולה כמו שולחן: קו למעלה ועמוד באמצע. **t** קטנה נראית כמו צלב קטן."
+      },
+      "words": [
+        {
+          "text": "talk",
+          "emoji": "🗣️",
+          "he": "לדבר"
+        },
+        {
+          "text": "test",
+          "emoji": "📝",
+          "he": "מבחן"
+        },
+        {
+          "text": "tree",
+          "emoji": "🌳",
+          "he": "עץ"
+        },
+        {
+          "text": "ten",
+          "emoji": "🔟",
+          "he": "עשר"
+        },
+        {
+          "text": "teacher",
+          "emoji": "👩‍🏫",
+          "he": "מורה"
+        }
+      ],
+      "items": [
+        {
+          "id": "pair-small",
+          "type": "mc",
+          "source": "worksheet",
+          "kind": "letters",
+          "prompt": "איזו היא האות הקטנה של [[T]]?",
+          "options": [
+            {
+              "text": "a"
+            },
+            {
+              "text": "b"
+            },
+            {
+              "text": "c"
+            },
+            {
+              "text": "t"
+            }
+          ],
+          "answer": "t",
+          "say": "tee",
+          "hints": [
+            "**T** גדולה כמו שולחן: קו למעלה ועמוד באמצע. **t** קטנה נראית כמו צלב קטן."
+          ]
+        },
+        {
+          "id": "pair-big",
+          "type": "mc",
+          "source": "worksheet",
+          "kind": "letters",
+          "prompt": "איזו היא האות הגדולה של [[t]]?",
+          "options": [
+            {
+              "text": "A"
+            },
+            {
+              "text": "B"
+            },
+            {
+              "text": "C"
+            },
+            {
+              "text": "T"
+            }
+          ],
+          "answer": "T",
+          "say": "tee",
+          "hints": [
+            "**T** גדולה כמו שולחן: קו למעלה ועמוד באמצע. **t** קטנה נראית כמו צלב קטן."
+          ]
+        },
+        {
+          "id": "lines-small",
+          "type": "lines",
+          "source": "worksheet",
+          "char": "t",
+          "prompt": "איזו [[t]] כתובה נכון על השורות?",
+          "variants": [
+            "ok",
+            "low",
+            "shrink"
+          ],
+          "answer": "ok",
+          "hints": [
+            "**t** מתחילה קצת מתחת לשורה העליונה ונגמרת בשורה השלישית."
+          ]
+        },
+        {
+          "id": "lines-big",
+          "type": "lines",
+          "source": "worksheet",
+          "char": "T",
+          "prompt": "איזו [[T]] כתובה נכון על השורות?",
+          "variants": [
+            "ok",
+            "shrink",
+            "low"
+          ],
+          "answer": "ok",
+          "hints": [
+            "אות גדולה מתחילה בשורה העליונה ונגמרת בשורה השלישית – תופסת שני רווחים."
+          ]
+        },
+        {
+          "id": "trace",
+          "type": "trace",
+          "source": "worksheet",
+          "chars": [
+            "T",
+            "t"
+          ],
+          "prompt": "כתבי [[T]] ו-[[t]] על השורות. עברי עם האצבע על הקו המקווקו.",
+          "hints": [
+            "התחילי מהנקודה הירוקה ועברי לאט על כל הקו המקווקו."
+          ]
+        },
+        {
+          "id": "listen-talk",
+          "type": "mc",
+          "source": "worksheet",
+          "kind": "pictures",
+          "prompt": "הקשיבי למילה ובחרי את התמונה המתאימה",
+          "say": "talk",
+          "options": [
+            {
+              "text": "talk",
+              "emoji": "🗣️",
+              "he": "לדבר"
+            },
+            {
+              "text": "ask",
+              "emoji": "🙋",
+              "he": "לשאול"
+            },
+            {
+              "text": "baby",
+              "emoji": "👶",
+              "he": "תינוק"
+            }
+          ],
+          "answer": "talk",
+          "hints": [
+            "המילה מתחילה באות [[T]]. חפשי משהו שמתחיל ב-[[T]]. אפשר ללחוץ 🔊 שוב."
+          ]
+        },
+        {
+          "id": "listen-test",
+          "type": "mc",
+          "source": "worksheet",
+          "kind": "pictures",
+          "prompt": "הקשיבי למילה ובחרי את התמונה המתאימה",
+          "say": "test",
+          "options": [
+            {
+              "text": "test",
+              "emoji": "📝",
+              "he": "מבחן"
+            },
+            {
+              "text": "alligator",
+              "emoji": "🐊",
+              "he": "תנין"
+            },
+            {
+              "text": "bus",
+              "emoji": "🚌",
+              "he": "אוטובוס"
+            }
+          ],
+          "answer": "test",
+          "hints": [
+            "המילה מתחילה באות [[T]]. חפשי משהו שמתחיל ב-[[T]]. אפשר ללחוץ 🔊 שוב."
+          ]
+        },
+        {
+          "id": "read-tree",
+          "type": "mc",
+          "source": "worksheet",
+          "kind": "pictures",
+          "prompt": "קראי את המילה ובחרי את התמונה המתאימה",
+          "word": "tree",
+          "options": [
+            {
+              "text": "tree",
+              "emoji": "🌳",
+              "he": "עץ"
+            },
+            {
+              "text": "apple",
+              "emoji": "🍎",
+              "he": "תפוח"
+            },
+            {
+              "text": "bag",
+              "emoji": "🎒",
+              "he": "תיק"
+            }
+          ],
+          "answer": "tree",
+          "hints": [
+            "המילה מתחילה באות [[t]]. איזו תמונה מתחילה ב-[[T]]?"
+          ]
+        },
+        {
+          "id": "read-ten",
+          "type": "mc",
+          "source": "worksheet",
+          "kind": "pictures",
+          "prompt": "קראי את המילה ובחרי את התמונה המתאימה",
+          "word": "ten",
+          "options": [
+            {
+              "text": "ten",
+              "emoji": "🔟",
+              "he": "עשר"
+            },
+            {
+              "text": "ask",
+              "emoji": "🙋",
+              "he": "לשאול"
+            },
+            {
+              "text": "banana",
+              "emoji": "🍌",
+              "he": "בננה"
+            }
+          ],
+          "answer": "ten",
+          "hints": [
+            "המילה מתחילה באות [[t]]. איזו תמונה מתחילה ב-[[T]]?"
+          ]
+        },
+        {
+          "id": "starts-teacher",
+          "type": "mc",
+          "source": "worksheet",
+          "kind": "words",
+          "prompt": "איזו מילה מתחילה באות [[T]]?",
+          "options": [
+            {
+              "text": "teacher",
+              "emoji": "👩‍🏫",
+              "he": "מורה"
+            },
+            {
+              "text": "ant",
+              "emoji": "🐜",
+              "he": "נמלה"
+            },
+            {
+              "text": "camp",
+              "emoji": "⛺",
+              "he": "מחנה"
+            }
+          ],
+          "answer": "teacher",
+          "hints": [
+            "הסתכלי על האות הראשונה בכל מילה. אנחנו מחפשות [[t]]."
+          ]
+        },
+        {
+          "id": "fill-talk",
+          "type": "fill",
+          "source": "worksheet",
+          "emoji": "🗣️",
+          "say": "talk",
+          "sentence": "___alk",
+          "words": [
+            "a",
+            "b",
+            "c",
+            "t"
+          ],
+          "answer": "t",
+          "hints": [
+            "אמרי את המילה בקול: לדבר 🗣️. איזה צליל שומעים בהתחלה?"
+          ]
+        },
+        {
+          "id": "fill-test",
+          "type": "fill",
+          "source": "worksheet",
+          "emoji": "📝",
+          "say": "test",
+          "sentence": "___est",
+          "words": [
+            "a",
+            "b",
+            "c",
+            "t"
+          ],
+          "answer": "t",
+          "hints": [
+            "אמרי את המילה בקול: מבחן 📝. איזה צליל שומעים בהתחלה?"
+          ]
+        }
+      ]
+    }
+  ],
+  "finale": {
+    "id": "final",
+    "title": "מבחן הכוח של ג׳רלד",
+    "count": 10,
+    "sort": 8
+  }
+}
